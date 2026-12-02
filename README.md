@@ -12,9 +12,7 @@
 
 ---
 
-> Estudo Análise e Desenvolvimento de Sistemas na **Fatec Sorocaba** e gosto de ver uma ideia sair do papel: da API ao deploy.
-> Já construí APIs REST, aplicações web e automações com IA, usando **Python (Flask)**, **React**, bancos relacionais e vetoriais, **Docker** e **AWS**.
-
+> Estudante de ADS na Fatec Sorocaba, focado em IA aplicada e DevOps. Gosto de levar uma ideia do código ao deploy.
 ---
 
 ## 🧩 Projetos em destaque
