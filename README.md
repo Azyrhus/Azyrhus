@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Azyrhus/Azyrhus/main/assets/banner.svg" alt="Cauã Azyrhus — Desenvolvedor Full Stack em formação" width="100%">
+<img src="https://raw.githubusercontent.com/Azyrhus/Azyrhus/main/assets/banner.svg" alt="Cauã Azyrhus — Desenvolvedor Full Stack" width="100%">
 
 <br>
 
