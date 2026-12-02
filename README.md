@@ -44,7 +44,7 @@ Projeto Integrador da Fatec Sorocaba (2026) em parceria com a **Uno Soluções**
 </td>
 <td width="50%" valign="top">
 
-### 🎮 [Valorant Manager](https://github.com/Azyrhus/ProjetoFinalDevOps)
+### 🎮 [Valorant Manager](https://github.com/AndreUSDrei/ProjetoFinalDevOps)
 *VCT Transfer & Tactical Simulator*
 
 Aplicação web de gestão de eSports, no estilo Football Manager, para o cenário competitivo de VALORANT. O foco foi percorrer o ciclo completo de **DevOps**.
@@ -83,14 +83,14 @@ Aplicação web de gestão de eSports, no estilo Football Manager, para o cenár
 
 ## 🎓 Formação
 
-- **2026** · Tecnólogo em Análise e Desenvolvimento de Sistemas (Programa AMS), **Fatec Sorocaba**
-- **2024** · Ensino Médio integrado ao Técnico em ADS, **Etec Fernando Prestes**
+- **2024** · Ensino Médio integrado ao Técnico em Análise e Desenvolvimento de Sistemas, **Etec Fernando Prestes**
+- **2026** · Tecnólogo em Análise e Desenvolvimento de Sistemas, **Fatec Sorocaba**
 
 ---
 
 ## 📫 Vamos conversar?
 
-Estou aberto a estágios e oportunidades na área de desenvolvimento.
+Estou aberto a oportunidades na área de desenvolvimento.
 
 - LinkedIn: [linkedin.com/in/cauã-de-andrade-nogueira](https://www.linkedin.com/in/cau%C3%A3-de-andrade-nogueira-b513b5364/)
-- E-mail: SEU-EMAIL@gmail.com
+- E-mail: cauanogueira.dev@gmail.com
